@@ -1,26 +1,26 @@
 {
-  "tag_name": "159.0.8154.58-1.1-1.20.2",
-  "name": "159.0.8154.58-1.1-1.20.2",
-  "published_at": "2026-12-13T04:04:19Z",
-  "html_url": "https://github.com/Anira-Dev/ungoogled-chromium-portable-builder/releases/tag/159.0.8154.58-1.1-1.20.2",
+  "tag_name": "159.0.8154.107-1.1-1.20.2",
+  "name": "159.0.8154.107-1.1-1.20.2",
+  "published_at": "2026-12-20T17:01:21Z",
+  "html_url": "https://github.com/Anira-Dev/ungoogled-chromium-portable-builder/releases/tag/159.0.8154.107-1.1-1.20.2",
   "assets": [
     {
-      "name": "ungoogled-chromium-portable-arm64-159.0.8154.58-1.1.7z",
-      "size": 120514212,
-      "browser_download_url": "https://github.com/Anira-Dev/ungoogled-chromium-portable-builder/releases/download/159.0.8154.58-1.1-1.20.2/ungoogled-chromium-portable-arm64-159.0.8154.58-1.1.7z",
-      "digest": "sha256:035261ebc3ac61530ed6bd039bbc183a2a72babb30c1c57597d261e0de708ab3"
+      "name": "ungoogled-chromium-portable-arm64-159.0.8154.107-1.1.7z",
+      "size": 120627534,
+      "browser_download_url": "https://github.com/Anira-Dev/ungoogled-chromium-portable-builder/releases/download/159.0.8154.107-1.1-1.20.2/ungoogled-chromium-portable-arm64-159.0.8154.107-1.1.7z",
+      "digest": "sha256:2a34365aef7f8866ad92e795248fa969942a057e2ef48246a555b0aa68b766ab"
     },
     {
-      "name": "ungoogled-chromium-portable-x64-159.0.8154.58-1.1.7z",
-      "size": 130603872,
-      "browser_download_url": "https://github.com/Anira-Dev/ungoogled-chromium-portable-builder/releases/download/159.0.8154.58-1.1-1.20.2/ungoogled-chromium-portable-x64-159.0.8154.58-1.1.7z",
-      "digest": "sha256:cda5dd58e72cd88c43750b435ac097c024ed74298649b1eb085a79d99aab8aac"
+      "name": "ungoogled-chromium-portable-x64-159.0.8154.107-1.1.7z",
+      "size": 130569221,
+      "browser_download_url": "https://github.com/Anira-Dev/ungoogled-chromium-portable-builder/releases/download/159.0.8154.107-1.1-1.20.2/ungoogled-chromium-portable-x64-159.0.8154.107-1.1.7z",
+      "digest": "sha256:f2f5741fe771cf93fdedc9a50f9099ad5b239ad39b84545edc581d7832d690a5"
     },
     {
-      "name": "ungoogled-chromium-portable-x86-159.0.8154.58-1.1.7z",
-      "size": 115886051,
-      "browser_download_url": "https://github.com/Anira-Dev/ungoogled-chromium-portable-builder/releases/download/159.0.8154.58-1.1-1.20.2/ungoogled-chromium-portable-x86-159.0.8154.58-1.1.7z",
-      "digest": "sha256:3c2a85d81a87800c24365d30e8601f8b04e29104765e4b2642b8be702308da20"
+      "name": "ungoogled-chromium-portable-x86-159.0.8154.107-1.1.7z",
+      "size": 116113482,
+      "browser_download_url": "https://github.com/Anira-Dev/ungoogled-chromium-portable-builder/releases/download/159.0.8154.107-1.1-1.20.2/ungoogled-chromium-portable-x86-159.0.8154.107-1.1.7z",
+      "digest": "sha256:96f59287fa0196d761bdd81681fc2eecd0cb250147f7525973506fb38bc0f4c0"
     }
   ]
 }
